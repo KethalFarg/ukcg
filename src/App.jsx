@@ -1,7 +1,7 @@
-import SteelMillSurvey from './Steel_Mill_Purchasing_Survey'
+import ITCDashboard from './ITC_Defense_Dashboard'
 
 function App() {
-  return <SteelMillSurvey />
+  return <ITCDashboard />
 }
 
 export default App
