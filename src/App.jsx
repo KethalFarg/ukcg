@@ -1,7 +1,7 @@
-import SteelMillSurvey from './Steel_Mill_Purchasing_Survey'
+import PublicIndustrySurvey from './Public_Industry_Survey'
 
 function App() {
-  return <SteelMillSurvey />
+  return <PublicIndustrySurvey />
 }
 
 export default App
